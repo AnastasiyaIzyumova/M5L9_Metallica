@@ -1,0 +1,27 @@
+server:
+  port: 8081
+
+spring:
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+    properties:
+      hibernate:
+        format_sql: true
+        highlight_sql: true
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/m5l9
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: 11121994
+
+  mvc:
+    view:
+      prefix: /WEB-INF/jsp/
+      suffix: .jsp
+springdoc:
+  swagger-ui:
+    path: /api-docs
